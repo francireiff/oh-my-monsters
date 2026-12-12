@@ -125,4 +125,5 @@ During refactoring, all seven original tests passed; 500 seeded random trajector
 
 ## License and attribution
 
-No license has been selected yet. Before publishing, the author should choose the intended license and review the retained character names and references to third-party games/events. This independent project is not affiliated with or endorsed by Ravensburger or Lucca Comics & Games. No third-party artwork is included.
+This independent project is not affiliated with or endorsed by Ravensburger or Lucca Comics & Games. No third-party artwork is included. 
+If you wanna see or play the board game, feel free to contact me on my email francescoreiff@gmail.com, and i will gladly send you the pdfs. 
