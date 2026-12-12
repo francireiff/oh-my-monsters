@@ -1,0 +1,21 @@
+{
+  "episodes": 50007,
+  "steps": 3147776,
+  "seconds": 516.9,
+  "wins": 4977,
+  "n": 5000,
+  "win_rate": 0.9954,
+  "ci_low": 0.9931065624565739,
+  "ci_high": 0.9969327705231111,
+  "demo": 15.9698,
+  "energy": 5.2496,
+  "talk": 2.3172,
+  "rest": 2.4156,
+  "move": 28.5778,
+  "francesco": 6.8534,
+  "valeria": 0.305,
+  "shared_steps": 8.191,
+  "loss_crowd": 10,
+  "loss_energy": 6,
+  "loss_demo": 7
+}

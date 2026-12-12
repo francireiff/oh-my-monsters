@@ -1,0 +1,88 @@
+{
+  "runs": [
+    {
+      "run": "current_new_seed1",
+      "config": "current",
+      "seed": 1,
+      "T50": 13007,
+      "T80": 17001,
+      "T90": 19000,
+      "T95": 24008,
+      "T99": 29017,
+      "T100": null,
+      "AUC_normalized": 0.850906958842759,
+      "test": {
+        "episodes": 100031,
+        "steps": 6252544,
+        "seconds": 1021.6,
+        "wins": 4938,
+        "n": 5000,
+        "win_rate": 0.9876,
+        "ci_low": 0.9841366514084037,
+        "ci_high": 0.9903146581614278,
+        "demo": 16.8576,
+        "energy": 4.9498,
+        "talk": 3.0216,
+        "rest": 0.5586,
+        "move": 27.2582,
+        "francesco": 7.0802,
+        "valeria": 0.2834,
+        "shared_steps": 11.5444,
+        "loss_crowd": 1,
+        "loss_energy": 9,
+        "loss_demo": 52
+      }
+    }
+  ],
+  "by_config": {
+    "current": {
+      "runs": 1,
+      "wins": 4938,
+      "test_games": 5000,
+      "mean_win_rate": 0.9876,
+      "sd_win_rate": null,
+      "mean_demo": 16.8576,
+      "mean_energy": 4.9498,
+      "mean_talk": 3.0216,
+      "mean_rest": 0.5586,
+      "mean_move": 27.2582,
+      "mean_francesco": 7.0802,
+      "mean_valeria": 0.2834,
+      "mean_shared_steps": 11.5444,
+      "loss_crowd": 1,
+      "loss_energy": 9,
+      "loss_demo": 52,
+      "mean_AUC_normalized": 0.850906958842759,
+      "T50": {
+        "mean": 13007,
+        "reached": 1,
+        "total": 1
+      },
+      "T80": {
+        "mean": 17001,
+        "reached": 1,
+        "total": 1
+      },
+      "T90": {
+        "mean": 19000,
+        "reached": 1,
+        "total": 1
+      },
+      "T95": {
+        "mean": 24008,
+        "reached": 1,
+        "total": 1
+      },
+      "T99": {
+        "mean": 29017,
+        "reached": 1,
+        "total": 1
+      },
+      "T100": {
+        "mean": null,
+        "reached": 0,
+        "total": 1
+      }
+    }
+  }
+}
